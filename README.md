@@ -122,3 +122,7 @@ It depends on whether the proof is presented in **plaintext** or inside a **Zero
 **Answer**:
 The anonymity set size is **10**.
 An anonymity set represents the group of users among whom a given transaction is indistinguishable. Since there are 10 unique deposits inside the Merkle Tree, any verified withdrawal cannot be mapped to any specific depositor, meaning the spent leaf could be any of the 10 deposited coins. Thus, the anonymity set size is 10.
+
+## Contributors
+
+- GitHub Copilot: assisted with repository initialization, README updates, and git operations.
